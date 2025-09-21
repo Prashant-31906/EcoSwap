@@ -1,0 +1,79 @@
+<%# Active Page Highlighting ke liye hum currentPath variable ka use karenge %>
+<% const currentPath = locals.currentPath || '' %>
+
+<header class="bg-white/90 backdrop-blur-lg shadow-sm fixed w-full top-0 left-0 z-50 transition-all duration-300 border-b border-slate-200/80">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center">
+      
+      <div class="flex-shrink-0">
+        <a href="/" class="text-2xl font-extrabold text-emerald-600 tracking-tighter hover:text-emerald-700 transition-colors">EcoSwap</a>
+      </div>
+
+      <nav class="hidden md:flex space-x-8 items-center">
+        <a href="/about" class="font-medium pb-1 transition-colors <%= currentPath === '/about' ? 'text-emerald-600 border-b-2 border-emerald-500' : 'text-slate-600 hover:text-emerald-600' %>">About Us</a>
+
+        <% if (user) { %>
+          <a href="/marketplace" class="font-medium pb-1 transition-colors <%= currentPath === '/marketplace' ? 'text-emerald-600 border-b-2 border-emerald-500' : 'text-slate-600 hover:text-emerald-600' %>">Marketplace</a>
+          <a href="/achievements" class="font-medium pb-1 transition-colors <%= currentPath === '/achievements' ? 'text-emerald-600 border-b-2 border-emerald-500' : 'text-slate-600 hover:text-emerald-600' %>">Achievements</a>
+          <a href="/community" class="font-medium pb-1 transition-colors <%= currentPath === '/community' ? 'text-emerald-600 border-b-2 border-emerald-500' : 'text-slate-600 hover:text-emerald-600' %>">Community</a>
+          
+          <div class="relative">
+            <button id="profileBtn" class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center hover:bg-slate-300 transition-colors duration-200 ring-2 ring-transparent hover:ring-emerald-400">
+              <i id="profileIcon" class="fas fa-user text-slate-600"></i>
+            </button>
+            <div id="profileMenu" class="hidden absolute right-0 mt-3 w-56 bg-white shadow-xl rounded-md overflow-hidden ring-1 ring-black ring-opacity-5 origin-top-right transition-all duration-200 ease-out transform opacity-0 scale-95">
+              <div class="px-4 py-3">
+                <p class="text-sm text-slate-800 font-semibold truncate"><%= user.name %></p>
+                <p class="text-xs text-slate-500 truncate"><%= user.email %></p>
+              </div>
+              <div class="border-t border-slate-100"></div>
+              <a href="/myprofile" class="flex items-center gap-3 px-4 py-2 text-sm text-slate-700 hover:bg-slate-100 hover:text-emerald-600 transition-colors"><i class="fas fa-user-circle w-4"></i>My Profile</a>
+              <a href="/profile/edit" class="flex items-center gap-3 px-4 py-2 text-sm text-slate-700 hover:bg-slate-100 hover:text-emerald-600 transition-colors"><i class="fas fa-cog w-4"></i>Edit Profile</a>
+              <div class="border-t border-slate-100"></div>
+              <a href="/logout" class="flex items-center gap-3 px-4 py-2 text-sm text-red-600 hover:bg-red-50 transition-colors"><i class="fas fa-sign-out-alt w-4"></i>Logout</a>
+            </div>
+          </div>
+        <% } else { %>
+          <a href="/login" class="px-5 py-2 text-sm font-semibold text-emerald-600 hover:bg-emerald-50 rounded-md transition">Login</a>
+          <a href="/register" class="px-5 py-2 text-sm font-semibold text-white bg-emerald-600 rounded-md hover:bg-emerald-700 transition shadow-sm">Register</a>
+        <% } %>
+      </nav>
+
+      <div class="md:hidden flex items-center">
+        <button id="menuBtn" class="text-slate-700 hover:text-emerald-600 focus:outline-none p-2">
+          <i id="menuIcon" class="fas fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-200">
+    <% if (user) { %>
+      <div class="px-4 py-4 border-b border-slate-200">
+        <p class="font-bold text-slate-800"><%= user.name %></p>
+        <p class="text-sm text-slate-500"><%= user.email %></p>
+      </div>
+    <% } %>
+
+    <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+        <a href="/about" class="block px-3 py-2 rounded-md text-base font-medium <%= currentPath === '/about' ? 'bg-emerald-50 text-emerald-700' : 'text-slate-700 hover:bg-slate-50' %>">About Us</a>
+        <% if (user) { %>
+            <a href="/marketplace" class="block px-3 py-2 rounded-md text-base font-medium <%= currentPath === '/marketplace' ? 'bg-emerald-50 text-emerald-700' : 'text-slate-700 hover:bg-slate-50' %>">Marketplace</a>
+            <a href="/achievements" class="block px-3 py-2 rounded-md text-base font-medium <%= currentPath === '/achievements' ? 'bg-emerald-50 text-emerald-700' : 'text-slate-700 hover:bg-slate-50' %>">Achievements</a>
+            <a href="/community" class="block px-3 py-2 rounded-md text-base font-medium <%= currentPath === '/community' ? 'bg-emerald-50 text-emerald-700' : 'text-slate-700 hover:bg-slate-50' %>">Community</a>
+        <% } %>
+    </div>
+    <div class="pt-4 pb-3 border-t border-slate-200">
+      <div class="px-2 space-y-1">
+        <% if (user) { %>
+            <a href="/myprofile" class="block px-3 py-2 rounded-md text-base font-medium <%= currentPath === '/myprofile' ? 'bg-emerald-50 text-emerald-700' : 'text-slate-700 hover:bg-slate-50' %>">My Profile</a>
+            <a href="/profile/edit" class="block px-3 py-2 rounded-md text-base font-medium <%= currentPath === '/profile/edit' ? 'bg-emerald-50 text-emerald-700' : 'text-slate-700 hover:bg-slate-50' %>">Edit Profile</a>
+            <a href="/logout" class="block px-3 py-2 rounded-md text-base font-medium text-red-600 hover:bg-red-50">Logout</a>
+        <% } else { %>
+            <a href="/login" class="block px-3 py-2 rounded-md text-base font-medium <%= currentPath === '/login' ? 'bg-emerald-50 text-emerald-700' : 'text-slate-700 hover:bg-slate-50' %>">Login</a>
+            <a href="/register" class="block px-3 py-2 rounded-md text-base font-medium <%= currentPath === '/register' ? 'bg-emerald-50 text-emerald-700' : 'text-slate-700 hover:bg-slate-50' %>">Register</a>
+        <% } %>
+      </div>
+    </div>
+  </div>
+</header>

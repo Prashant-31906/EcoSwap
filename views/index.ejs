@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoSwap - Home</title>
+  <link href="/css/style.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body class="flex flex-col min-h-screen bg-gradient-to-br from-slate-50 via-emerald-50 to-teal-100">
+
+  <%- include('partials/header') %>
+
+  <main class="pt-20 flex-grow">
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-emerald-100 to-teal-200 py-24 text-center overflow-hidden">
+      <div class="relative z-10 max-w-4xl mx-auto px-4">
+        <h1 class="text-4xl md:text-6xl font-extrabold text-emerald-900 tracking-tight opacity-0 animate-fade-in-up">
+          Your Waste, Someone’s Resource ♻️
+        </h1>
+        <p class="mt-6 text-lg text-slate-700 max-w-2xl mx-auto opacity-0 animate-fade-in-up animation-delay-200">
+          A vibrant marketplace for buying, selling, and reusing waste materials. Join us in building a sustainable future, one swap at a time.
+        </p>
+        <div class="mt-8 flex justify-center gap-4 opacity-0 animate-fade-in-up animation-delay-400">
+          <a href="/marketplace" class="px-8 py-3 bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-semibold rounded-lg shadow-lg hover:from-emerald-600 hover:to-teal-600 transition-all duration-300 transform hover:scale-105">
+            Explore Marketplace
+          </a>
+          <a href="/post" class="px-8 py-3 bg-white border border-emerald-600 text-emerald-600 font-semibold rounded-lg shadow-md hover:bg-emerald-50 transition-all duration-300 transform hover:scale-105">
+            Post Your Waste
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="max-w-7xl mx-auto py-20 px-6">
+      <div class="text-center mb-12 opacity-0 animate-fade-in-up">
+        <h2 class="text-3xl font-bold text-slate-800">Why Choose EcoSwap?</h2>
+        <p class="mt-2 text-slate-500">We make sustainable living simple and accessible for everyone.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+        <!-- Card 1 -->
+        <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 opacity-0 animate-fade-in-up animation-delay-200">
+          <div class="bg-emerald-100 text-emerald-600 rounded-full h-16 w-16 mx-auto flex items-center justify-center animate-bounce">
+            <i class="fas fa-recycle text-2xl"></i>
+          </div>
+          <h3 class="font-semibold text-lg mt-6 text-slate-800">Sustainable Marketplace</h3>
+          <p class="text-slate-500 mt-2 text-sm">An easy-to-use platform to sell or acquire reusable waste materials.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 opacity-0 animate-fade-in-up animation-delay-400">
+          <div class="bg-teal-100 text-teal-600 rounded-full h-16 w-16 mx-auto flex items-center justify-center animate-pulse">
+            <i class="fas fa-industry text-2xl"></i>
+          </div>
+          <h3 class="font-semibold text-lg mt-6 text-slate-800">Boost Circular Economy</h3>
+          <p class="text-slate-500 mt-2 text-sm">Give waste a new life, reduce landfill, and create value from discards.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 opacity-0 animate-fade-in-up animation-delay-600">
+          <div class="bg-sky-100 text-sky-600 rounded-full h-16 w-16 mx-auto flex items-center justify-center">
+            <i class="fas fa-users text-2xl"></i>
+          </div>
+          <h3 class="font-semibold text-lg mt-6 text-slate-800">Engaged Community</h3>
+          <p class="text-slate-500 mt-2 text-sm">Share impact stories, connect with NGOs, and track collective progress.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 opacity-0 animate-fade-in-up animation-delay-800">
+          <div class="bg-orange-100 text-orange-600 rounded-full h-16 w-16 mx-auto flex items-center justify-center">
+            <i class="fas fa-shield-alt text-2xl"></i>
+          </div>
+          <h3 class="font-semibold text-lg mt-6 text-slate-800">Trusted & Secure</h3>
+          <p class="text-slate-500 mt-2 text-sm">Connect with verified users and enjoy secure, hassle-free transactions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marketplace Items -->
+    <section class="bg-white py-20">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-gray-800 mb-12 text-center">Freshly Listed Items</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Example Card -->
+          <div class="bg-slate-50 border border-slate-200 rounded-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl">
+            <div class="relative">
+              <img src="https://images.unsplash.com/photo-1582287817399-4a31a895743d?q=80&w=1740&auto=format&fit=crop" alt="Old Wooden Pallets" class="w-full h-56 object-cover group-hover:opacity-90 transition-opacity duration-300">
+              <span class="absolute top-4 left-4 bg-emerald-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Wood</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-bold text-xl text-slate-800">Old Wooden Pallets</h3>
+              <p class="text-slate-500 mt-2 text-sm">10 sturdy pallets, perfect for DIY furniture projects or garden beds.</p>
+              <div class="flex justify-between items-center mt-4">
+                <p class="font-extrabold text-2xl text-emerald-600">₹500</p>
+                <a href="#" class="px-5 py-2 bg-emerald-600 text-white font-semibold rounded-lg hover:bg-emerald-700 transition-colors duration-300">View Details</a>
+              </div>
+            </div>
+          </div>
+          <!-- More items ... -->
+        </div>
+        <div class="mt-12 text-center">
+          <a href="/marketplace" class="px-8 py-3 bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-semibold rounded-lg shadow-md hover:from-emerald-600 hover:to-teal-600 transition-all duration-300">
+            See All Listings
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <%- include('partials/footer') %>
+
+  <script src="https://kit.fontawesome.com/a2d9d6a04f.js" crossorigin="anonymous"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

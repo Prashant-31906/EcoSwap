@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - EcoSwap</title>
+  <link href="/css/style.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body class="flex flex-col min-h-screen bg-white">
+
+  <%- include('partials/header') %>
+
+  <main class="pt-16 flex-grow">
+
+    <section class="relative bg-emerald-700 text-white py-24 sm:py-32">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1542601906-8b9a23a3b37a?q=80&w=1740&auto=format&fit=crop" class="w-full h-full object-cover opacity-30" alt="Green forest background">
+        </div>
+        <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight">Connecting communities for a sustainable tomorrow.</h1>
+            <p class="mt-6 text-lg md:text-xl max-w-3xl mx-auto text-emerald-100">EcoSwap was born from a simple idea: one person's waste can be another's treasure. We are a platform dedicated to fostering a circular economy by making it easy to buy, sell, and reuse waste materials.</p>
+        </div>
+    </section>
+
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold text-slate-800">Our Mission</h2>
+                <p class="mt-4 text-lg text-slate-600">We are committed to building a platform that not only benefits individuals but also our planet.</p>
+            </div>
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <div class="text-emerald-500 text-4xl mb-4">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800">Reduce Landfill</h3>
+                    <p class="mt-2 text-slate-600">By giving waste a second life, we aim to significantly reduce the amount of reusable material ending up in landfills.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <div class="text-teal-500 text-4xl mb-4">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800">Promote Circular Economy</h3>
+                    <p class="mt-2 text-slate-600">We facilitate a system where resources are kept in use for as long as possible, extracting the maximum value from them.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <div class="text-sky-500 text-4xl mb-4">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800">Empower Communities</h3>
+                    <p class="mt-2 text-slate-600">We connect individuals, local businesses, and NGOs, creating a network that works together for a cleaner environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold text-slate-800">Meet the Team</h2>
+                <p class="mt-4 text-lg text-slate-600">The passionate individuals behind EcoSwap.</p>
+            </div>
+            <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <img class="w-32 h-32 rounded-full mx-auto shadow-lg" src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=2080&auto=format&fit=crop" alt="Team member 1">
+                    <h3 class="mt-4 text-xl font-bold text-slate-800">Priya Sharma</h3>
+                    <p class="text-emerald-600">Founder & Visionary</p>
+                </div>
+                <div class="text-center">
+                    <img class="w-32 h-32 rounded-full mx-auto shadow-lg" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1887&auto=format&fit=crop" alt="Team member 2">
+                    <h3 class="mt-4 text-xl font-bold text-slate-800">Amit Kumar</h3>
+                    <p class="text-emerald-600">Lead Developer</p>
+                </div>
+                <div class="text-center">
+                    <img class="w-32 h-32 rounded-full mx-auto shadow-lg" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1961&auto=format&fit=crop" alt="Team member 3">
+                    <h3 class="mt-4 text-xl font-bold text-slate-800">Sneha Verma</h3>
+                    <p class="text-emerald-600">Community Manager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-emerald-600">
+        <div class="max-w-4xl mx-auto text-center py-16 px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-extrabold text-white">Ready to make a difference?</h2>
+            <p class="mt-4 text-lg text-emerald-100">Join thousands of others in our community who are turning waste into value.</p>
+            <a href="/register" class="mt-8 inline-block bg-white text-emerald-600 font-bold py-3 px-8 rounded-lg text-lg hover:bg-emerald-50 transition">
+                Join Our Community Today
+            </a>
+        </div>
+    </section>
+
+  </main>
+
+  <%- include('partials/footer') %>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

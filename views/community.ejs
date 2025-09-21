@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Communities - EcoSwap</title>
+  <link href="/css/style.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body class="flex flex-col min-h-screen bg-slate-50">
+
+  <%- include('partials/header') %>
+
+  <main class="pt-24 flex-grow">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-12">
+        <h1 class="text-4xl font-extrabold text-slate-800 tracking-tight">Join a Community</h1>
+        <p class="mt-4 text-lg text-slate-600 max-w-3xl mx-auto">Connect with like-minded people, share ideas, and organize events for a greener planet.</p>
+        <div class="mt-6">
+            <a href="/community/create" class="px-6 py-3 bg-emerald-600 text-white font-semibold rounded-lg shadow-md hover:bg-emerald-700 transition-all duration-300">
+                Create New Community
+            </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden flex flex-col transition hover:shadow-2xl hover:-translate-y-1">
+          <img class="h-48 w-full object-cover" src="https://images.unsplash.com/photo-1542601906-8b9a23a3b37a?q=80&w=1740&auto=format&fit=crop" alt="Tree Planters">
+          <div class="p-6 flex flex-col flex-grow">
+            <h2 class="text-xl font-bold text-slate-800">Tree Planters India</h2>
+            <p class="mt-2 text-slate-600 text-sm flex-grow">A group dedicated to increasing the green cover in urban areas. Join us for weekly plantation drives.</p>
+            <div class="mt-4 flex justify-between items-center">
+                <div class="flex items-center text-sm text-slate-500">
+                    <i class="fas fa-users mr-2"></i> 1,200 Members
+                </div>
+                <a href="#" class="px-4 py-2 bg-emerald-100 text-emerald-800 text-sm font-semibold rounded-md hover:bg-emerald-200 transition">Join</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden flex flex-col transition hover:shadow-2xl hover:-translate-y-1">
+          <img class="h-48 w-full object-cover" src="https://images.unsplash.com/photo-1617068733073-2c634045f064?q=80&w=1740&auto=format&fit=crop" alt="Waste Recyclers">
+          <div class="p-6 flex flex-col flex-grow">
+            <h2 class="text-xl font-bold text-slate-800">Waste Warriors</h2>
+            <p class="mt-2 text-slate-600 text-sm flex-grow">Community for people passionate about recycling and upcycling waste into useful products.</p>
+            <div class="mt-4 flex justify-between items-center">
+                <div class="flex items-center text-sm text-slate-500">
+                    <i class="fas fa-users mr-2"></i> 850 Members
+                </div>
+                <a href="#" class="px-4 py-2 bg-emerald-100 text-emerald-800 text-sm font-semibold rounded-md hover:bg-emerald-200 transition">Join</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden flex flex-col transition hover:shadow-2xl hover:-translate-y-1">
+          <img class="h-48 w-full object-cover" src="https://images.unsplash.com/photo-1588211484832-85e6b1385103?q=80&w=1740&auto=format&fit=crop" alt="River Cleaners">
+          <div class="p-6 flex flex-col flex-grow">
+            <h2 class="text-xl font-bold text-slate-800">River Clean-up Crew</h2>
+            <p class="mt-2 text-slate-600 text-sm flex-grow">Volunteers working to clean local rivers and water bodies. We organize monthly clean-up events.</p>
+            <div class="mt-4 flex justify-between items-center">
+                <div class="flex items-center text-sm text-slate-500">
+                    <i class="fas fa-users mr-2"></i> 530 Members
+                </div>
+                <a href="#" class="px-4 py-2 bg-emerald-100 text-emerald-800 text-sm font-semibold rounded-md hover:bg-emerald-200 transition">Join</a>
+            </div>
+          </div>
+        </div>
+        
+        </div>
+    </div>
+  </main>
+
+  <%- include('partials/footer') %>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
